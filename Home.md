@@ -1,0 +1,1 @@
+Welcome to the 50-percent wiki!
