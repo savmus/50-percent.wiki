@@ -1,3 +1,5 @@
+With use of ActiveStorage for images.
+
 ### users
 | Name             | Data Type | Details                   |
 |------------------|-----------|---------------------------|
