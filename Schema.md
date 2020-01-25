@@ -15,7 +15,7 @@
 | city             | string    |                           |
 | state            | string    |                           |
 | country          | string    |                           |
-| wesite           | string    |                           |
+| website          | string    |                           |
 | twitter          | string    |                           |
 | facebook         | string    |                           |
 | instagram        | string    |                           |
