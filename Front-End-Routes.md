@@ -28,17 +28,6 @@ Routes, defined under App, that render the components under NavBar:
     * ProfileForm
     * UserIndex
       * UserIndexItem
-* /user/:user_id/galleries
-  * ProfileComponent
-    * GalleryIndex
-      * GalleryIndexItem
-    * ProfileForm
-    * UserIndex
-      * UserIndexItem
-* /gallery/:gallery_id
-  * GalleryDetail
-    * PhotoIndex
-      * PhotoIndexItem
 * /liked
   * PhotoIndex
     * PhotoIndexItem
